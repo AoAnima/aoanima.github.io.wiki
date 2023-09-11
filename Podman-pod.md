@@ -1,4 +1,5 @@
 Создаём pod 
+
 `$ podman pod create --name nextcloud -p 80:80/tcp `
 Есди выведим список образов то увидим что мог появится localhost/podman-pause
 `$ podman images`
