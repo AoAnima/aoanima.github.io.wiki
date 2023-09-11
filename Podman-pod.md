@@ -29,13 +29,13 @@ $ podman run --init -dt --pod nextcloud  -v /catatonit localhost/alt_caddy:1.0
 $ podman run --init -dt --pod nextcloud  localhost/alt_caddy:1.0
 
 Error: cannot get namespace path unless container 7d236b925d15fb041f64e9654bbbfc485d1c2c237e4de9f9cd9265bad5e96051 is running: container is stopped
-
+```
 Если изучим этот контейнер
-
+```
 $ podman container inspect 7d236b925d15fb041f64e9654bbbfc485d1c2c237e4de9f9cd9265bad5e96051
 ```
 
-в полу ImageName увидим что это тот самый "ImageName": ```    "localhost/podman-pause:4.4.4-1680816503" ```
+в поле ImageName увидим что это тот самый "ImageName": ```    "localhost/podman-pause:4.4.4-1680816503" ```
 
 
 Попытки щапутсить его вручную завершатся ошибкой
