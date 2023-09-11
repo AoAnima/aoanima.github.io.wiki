@@ -1,7 +1,9 @@
 Создаём pod 
 
 `$ podman pod create --name nextcloud -p 80:80/tcp `
+
 Есди выведим список образов то увидим что мог появится localhost/podman-pause
+
 `$ podman images`
 `REPOSITORY                     TAG               IMAGE ID      CREATED        SIZE`
 `localhost/podman-pause         4.4.4-1680816503  a08f56ae6728  3 days ago     62.1 kB`
